@@ -1,0 +1,5 @@
+language,operation,structure,records,time_ms
+Java,insert,HashMap,10000,12.6501
+Java,search,HashMap,10000,1.6967
+Java,insert,TreeMap,10000,10.5363
+Java,traversal,TreeMap,10000,5.9285
